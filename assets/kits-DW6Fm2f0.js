@@ -1,0 +1,1 @@
+import{Dc as e,zc as t}from"./index-5VHsmU6D.js";import{t as n}from"./site-header-D8_5LGNb.js";var r=t();function i(){return(0,r.jsxs)(`div`,{className:`min-h-dvh bg-background text-foreground`,children:[(0,r.jsx)(n,{maxWidth:`max-w-7xl`}),(0,r.jsx)(e,{})]})}export{i as component};
