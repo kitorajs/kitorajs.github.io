@@ -1,1 +1,0 @@
-import{Vc as e,yi as t}from"./index-C7oV_IYY.js";var n=e();function r({children:e,height:r,testId:i,className:a}){return(0,n.jsx)(`div`,{"data-testid":i,className:t(`relative rounded-xl border bg-background shadow-sm`,r?`overflow-hidden`:`p-3`,a),style:r?{height:r}:void 0,children:e})}export{r as t};

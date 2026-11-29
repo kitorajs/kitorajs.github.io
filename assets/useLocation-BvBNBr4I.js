@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-S-ySWqyJ.js";import{Bc as t,Gc as n,Hc as r,Lc as i}from"./index-Y6tk9Kjp.js";var a=e(n(),1);function o(e){let n=t(),o=(0,a.useRef)(void 0);return i(n.stores.location,t=>{let i=e?.select?e.select(t):t;if(e?.structuralSharing??n.options.defaultStructuralSharing){let e=r(o.current,i);return o.current=e,e}return i})}export{o as t};

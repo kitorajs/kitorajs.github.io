@@ -1,0 +1,1 @@
+import{Qo as e}from"./index-Y6tk9Kjp.js";function t(t){return e(t)}export{t};

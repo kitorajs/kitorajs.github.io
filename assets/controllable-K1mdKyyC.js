@@ -1,1 +1,0 @@
-import{r as e}from"./rolldown-runtime-S-ySWqyJ.js";import{Gc as t}from"./index-C7oV_IYY.js";var n=e(t(),1);function r(e,t,r){let[i,a]=(0,n.useState)(t),o=(0,n.useRef)(r);o.current=r;let s=(0,n.useCallback)(e=>{a(e),o.current?.(e)},[]);return[e===void 0?i:e,s]}export{r as t};

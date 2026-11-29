@@ -1,1 +1,0 @@
-import{Qo as e}from"./index-C7oV_IYY.js";function t(t){return e(t)}export{t};
