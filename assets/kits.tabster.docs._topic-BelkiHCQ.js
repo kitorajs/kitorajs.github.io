@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/kits.tabster.docs._topic-Dt7Ls6Dp.js"])))=>i.map(i=>d[i]);
+import{Mc as e,Oc as t,jc as n}from"./index-CMNIWte0.js";var r=e(`/kits/tabster/docs/$topic`)({component:n(()=>t(()=>import(`./kits.tabster.docs._topic-Dt7Ls6Dp.js`),__vite__mapDeps([0])),`component`)});export{r as t};

@@ -1,1 +1,0 @@
-import{r as e}from"./rolldown-runtime-S-ySWqyJ.js";import{Uc as t,zc as n}from"./index-5VHsmU6D.js";import{s as r}from"./validate-BpHC0iYj.js";var i=e(t(),1),a=n(),o=(0,i.createContext)(r);function s({formatters:e,children:t}){return(0,a.jsx)(o.Provider,{value:{...r,...e},children:t})}function c(){return(0,i.useContext)(o)}export{c as n,s as t};

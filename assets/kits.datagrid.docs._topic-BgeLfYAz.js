@@ -1,1 +1,0 @@
-import{t as e}from"./kit-docs-D6d7XLf0.js";import{zc as t}from"./index-5VHsmU6D.js";import{t as n}from"./kits.datagrid.docs._topic-B1-Hm44v.js";import"./kit-gallery-6UV7LdxS.js";var r=t();function i(){let{topic:t}=n.useParams();return(0,r.jsx)(e,{gallery:`/kits/datagrid`,topic:t})}export{i as component};

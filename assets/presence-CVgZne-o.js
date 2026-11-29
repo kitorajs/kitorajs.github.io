@@ -1,1 +1,0 @@
-import{Xo as e}from"./index-5VHsmU6D.js";function t(t){return e(t)}export{t};
