@@ -1,0 +1,1 @@
+import{Ii as e}from"./index-8cM3uV-9.js";var t=e(`clock`,[[`path`,{d:`M12 6v6l4 2`,key:`mmk7yg`}],[`circle`,{cx:`12`,cy:`12`,r:`10`,key:`1mglay`}]]);export{t};

@@ -1,1 +1,0 @@
-import{Ii as e}from"./index-Y6tk9Kjp.js";var t=e(`circle`,[[`circle`,{cx:`12`,cy:`12`,r:`10`,key:`1mglay`}]]);export{t};

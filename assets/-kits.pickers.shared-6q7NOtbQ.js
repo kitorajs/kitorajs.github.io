@@ -1,0 +1,1 @@
+import{Vc as e,yi as t}from"./index-8cM3uV-9.js";var n=e();function r({children:e,testId:r,className:i}){return(0,n.jsx)(`div`,{"data-testid":r,className:t(`min-h-10`,i),children:e})}export{r as t};
