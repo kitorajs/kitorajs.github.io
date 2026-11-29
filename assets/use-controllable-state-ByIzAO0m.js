@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-S-ySWqyJ.js";import{Gc as t}from"./index-C7oV_IYY.js";var n=e(t(),1);function r({value:e,defaultValue:t,onChange:r}){let[i,a]=(0,n.useState)(t),o=e!==void 0;return[o?e:i,e=>{o||a(e),r?.(e)}]}export{r as t};

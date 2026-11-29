@@ -1,1 +1,0 @@
-import{Qo as e}from"./index-CMNIWte0.js";function t(t){return e(t)}export{t};

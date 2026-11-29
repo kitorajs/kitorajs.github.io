@@ -1,1 +1,0 @@
-import{t as e}from"./kit-docs-DmW6vOgb.js";import{Vc as t}from"./index-CMNIWte0.js";import{t as n}from"./kits.tabster.docs._topic-BelkiHCQ.js";import"./kit-gallery-sWEt3aob.js";var r=t();function i(){let{topic:t}=n.useParams();return(0,r.jsx)(e,{gallery:`/kits/tabster`,topic:t})}export{i as component};

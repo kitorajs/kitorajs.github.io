@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/kits.datagrid.docs._topic-B4iPvl_L.js"])))=>i.map(i=>d[i]);
+import{Mc as e,Oc as t,jc as n}from"./index-C7oV_IYY.js";var r=e(`/kits/datagrid/docs/$topic`)({component:n(()=>t(()=>import(`./kits.datagrid.docs._topic-B4iPvl_L.js`),__vite__mapDeps([0])),`component`)});export{r as t};

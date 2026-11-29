@@ -1,0 +1,1 @@
+import{Cc as e,bc as t,wc as n,xc as r}from"./index-C7oV_IYY.js";function i(t,r,i){let a=n(t,{orientation:`both`});return a===null?null:e(a,r,{count:i})}function a(e,n,i,a){let o=r(e);return o===null?null:t(o,n,{count:i,columns:a})}export{i as n,a as t};
