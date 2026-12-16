@@ -1,1 +1,0 @@
-import{Mr as e,Vn as t}from"./index-CHmuHawV.js";function n(){return t()}function r(t,n){return e(t,n)}export{n,r as t};

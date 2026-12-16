@@ -1,0 +1,1 @@
+import{Zc as e}from"./index-D4B7C8-8.js";import{o as t}from"./field-config-BtrstSpT.js";var n=e();function r({renderHelp:e,helpDisplay:r,children:i}){return e===void 0&&r===void 0?(0,n.jsx)(n.Fragment,{children:i}):(0,n.jsx)(t,{renderHelp:e,helpDisplay:r,children:i})}export{r as t};

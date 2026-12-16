@@ -1,0 +1,1 @@
+import{Zc as e,ki as t}from"./index-D4B7C8-8.js";var n=e();function r({children:e,testId:r,className:i}){return(0,n.jsx)(`div`,{"data-testid":r,className:t(`relative`,i),children:e})}export{r as t};

@@ -1,1 +1,0 @@
-import{Kc as e,wi as t}from"./index-CHmuHawV.js";var n=e();function r({children:e,testId:r,className:i}){return(0,n.jsx)(`div`,{"data-testid":r,className:t(`relative`,i),children:e})}export{r as t};

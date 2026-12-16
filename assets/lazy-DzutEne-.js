@@ -1,3 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/editor-a_Q2qlK1.js"])))=>i.map(i=>d[i]);
-import{r as e}from"./rolldown-runtime-S-ySWqyJ.js";import{Kc as t,Nc as n,Xc as r}from"./index-CHmuHawV.js";import{a as i}from"./shell-YPvcgItw.js";var a=e(r(),1),o=t(),s=20,c=16,l=(0,a.lazy)(()=>n(()=>import(`./editor-a_Q2qlK1.js`).then(e=>e.f).then(e=>({default:e.CodeEditorPreset})),__vite__mapDeps([0])));function u(e){let t=(e.value??e.defaultValue??``).split(`
-`).length;return(0,o.jsx)(a.Suspense,{fallback:(0,o.jsx)(i,{kind:`code`,header:e.header??e.filename!==void 0?`code`:!1,statusBar:e.statusBar!==!1,bodyStyle:{height:e.height??t*s+c,minHeight:e.minHeight,maxHeight:e.maxHeight},className:e.className}),children:(0,o.jsx)(l,{...e})})}export{u as t};

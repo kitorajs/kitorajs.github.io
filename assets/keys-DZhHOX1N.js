@@ -1,1 +1,0 @@
-import{Ec as e,Oc as t,Tc as n,kc as r}from"./index-CHmuHawV.js";function i(e,n,i){let a=r(e,{orientation:`both`});return a===null?null:t(a,n,{count:i})}function a(t,r,i,a){let o=e(t);return o===null?null:n(o,r,{count:i,columns:a})}export{i as n,a as t};
