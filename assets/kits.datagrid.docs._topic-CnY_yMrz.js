@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/kits.datagrid.docs._topic-DAs_32zy.js"])))=>i.map(i=>d[i]);
-import{Hc as e,Rc as t,Vc as n}from"./index-D4B7C8-8.js";var r=e(`/kits/datagrid/docs/$topic`)({component:n(()=>t(()=>import(`./kits.datagrid.docs._topic-DAs_32zy.js`),__vite__mapDeps([0])),`component`)});export{r as t};

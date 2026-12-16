@@ -1,0 +1,1 @@
+import{ls as e}from"./index-DU0w7Kkl.js";function t(t){return e(t)}export{t};

@@ -1,0 +1,1 @@
+import{Fc as e,Mc as t,Pc as n,jc as r}from"./index-DU0w7Kkl.js";function i(t,r,i){let a=e(t,{orientation:`both`});return a===null?null:n(a,r,{count:i})}function a(e,n,i,a){let o=t(e);return o===null?null:r(o,n,{count:i,columns:a})}export{i as n,a as t};

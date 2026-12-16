@@ -1,1 +1,0 @@
-import{Zc as e,ki as t}from"./index-D4B7C8-8.js";var n=e();function r({children:e,height:r,testId:i,className:a}){return(0,n.jsx)(`div`,{"data-testid":i,className:t(`relative overflow-hidden rounded-xl border bg-background shadow-sm`,a),style:{height:r},children:e})}export{r as t};

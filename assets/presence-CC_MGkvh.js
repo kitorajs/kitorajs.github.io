@@ -1,1 +1,0 @@
-import{cs as e}from"./index-D4B7C8-8.js";function t(t){return e(t)}export{t};

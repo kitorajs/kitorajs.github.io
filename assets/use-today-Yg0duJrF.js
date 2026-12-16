@@ -1,0 +1,1 @@
+import{W as e}from"./time-BCQpNqPi.js";import{as as t,rs as n}from"./index-DU0w7Kkl.js";function r(r){let i=t(r),a=n();return e(i,new Date(a))}export{r as t};
