@@ -1,0 +1,1 @@
+import{t as e}from"./kit-docs-DAOjTKRV.js";import{Kc as t}from"./index-CHmuHawV.js";import{t as n}from"./kits.tasklists.docs._topic-C6DmEj2_.js";import"./kit-gallery-N-kgJ_AE.js";var r=t();function i(){let{topic:t}=n.useParams();return(0,r.jsx)(e,{gallery:`/kits/tasklists`,topic:t})}export{i as component};

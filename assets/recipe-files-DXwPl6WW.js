@@ -1,1 +1,0 @@
-import{Vc as e}from"./index-8cM3uV-9.js";import{n as t}from"./code-block-njn6zRcj.js";var n=e();function r({files:e}){return(0,n.jsx)(t,{className:`mt-4`,maxHeight:520,files:e.map(e=>({name:e.name,code:e.source,lineNumbers:!0}))})}export{r as default};

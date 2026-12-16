@@ -1,0 +1,1 @@
+import"./rolldown-runtime-S-ySWqyJ.js";import{Kc as e,Xc as t,wi as n}from"./index-CHmuHawV.js";t();var r=e();function i({as:e=`span`,active:t=!0,className:i,...a}){return(0,r.jsx)(e,{"data-slot":`shimmer`,"data-active":t?``:void 0,className:n(t&&`text-muted-foreground motion-safe:animate-shimmer`,i),...a})}export{i as t};

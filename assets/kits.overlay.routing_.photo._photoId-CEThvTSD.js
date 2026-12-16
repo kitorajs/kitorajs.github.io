@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/kits.overlay.routing_.photo._photoId-C5SEqFlJ.js"])))=>i.map(i=>d[i]);
+import{Ic as e,Lc as t,Nc as n}from"./index-CHmuHawV.js";var r=t(`/kits/overlay/routing_/photo/$photoId`)({component:e(()=>n(()=>import(`./kits.overlay.routing_.photo._photoId-C5SEqFlJ.js`),__vite__mapDeps([0])),`component`)});export{r as t};

@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/kits.tabster.docs._topic-mBvewamI.js"])))=>i.map(i=>d[i]);
+import{Ic as e,Lc as t,Nc as n}from"./index-CHmuHawV.js";var r=t(`/kits/tabster/docs/$topic`)({component:e(()=>n(()=>import(`./kits.tabster.docs._topic-mBvewamI.js`),__vite__mapDeps([0])),`component`)});export{r as t};

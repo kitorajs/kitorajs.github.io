@@ -1,0 +1,1 @@
+import{Vi as e}from"./index-CHmuHawV.js";var t=e(`text-align-justify`,[[`path`,{d:`M3 5h18`,key:`1u36vt`}],[`path`,{d:`M3 12h18`,key:`1i2n21`}],[`path`,{d:`M3 19h18`,key:`awlh7x`}]]);export{t};

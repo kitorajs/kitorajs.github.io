@@ -1,0 +1,1 @@
+function e(e){return e?{help:e.help,labelAddon:e.labelAddon,labelEnd:e.labelEnd,renderHelp:e.renderHelp,helpDisplay:e.helpDisplay}:{}}function t(t,n){return{label:t?.label??n.label,hint:t?.description??n.hint,...e(t)}}export{e as n,t};
