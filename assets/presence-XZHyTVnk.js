@@ -1,0 +1,1 @@
+import{ls as e}from"./index-yhgc1Js5.js";function t(t){return e(t)}export{t};

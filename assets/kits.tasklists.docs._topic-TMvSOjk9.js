@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/kits.tasklists.docs._topic-ChJilqxc.js"])))=>i.map(i=>d[i]);
-import{Hc as e,Uc as t,zc as n}from"./index-DU0w7Kkl.js";var r=t(`/kits/tasklists/docs/$topic`)({component:e(()=>n(()=>import(`./kits.tasklists.docs._topic-ChJilqxc.js`),__vite__mapDeps([0])),`component`)});export{r as t};

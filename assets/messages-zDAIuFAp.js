@@ -1,1 +1,0 @@
-import{In as e,Ir as t}from"./index-DU0w7Kkl.js";function n(){return e()}function r(e,n){return t(e,n)}export{n,r as t};

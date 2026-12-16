@@ -1,1 +1,0 @@
-import{Ai as e,Qc as t}from"./index-DU0w7Kkl.js";var n=t();function r({children:t,height:r,testId:i,className:a}){return(0,n.jsx)(`div`,{"data-testid":i,className:e(`relative overflow-hidden rounded-xl border bg-background shadow-sm`,a),style:{height:r},children:t})}export{r as t};
