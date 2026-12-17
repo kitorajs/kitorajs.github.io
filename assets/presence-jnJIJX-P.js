@@ -1,0 +1,1 @@
+import{ls as e}from"./index-5_MGVkUx.js";function t(t){return e(t)}export{t};

@@ -1,1 +1,0 @@
-import{Bc as e,Qc as t}from"./index-yhgc1Js5.js";import{t as n}from"./site-header-B9Bnxh9s.js";var r=t();function i(){return(0,r.jsxs)(`div`,{className:`min-h-dvh bg-background text-foreground`,children:[(0,r.jsx)(n,{maxWidth:`max-w-7xl`}),(0,r.jsx)(`main`,{children:(0,r.jsx)(e,{})})]})}export{i as component};
