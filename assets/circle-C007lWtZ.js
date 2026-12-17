@@ -1,0 +1,1 @@
+import{qi as e}from"./index-YT43GRdg.js";var t=e(`circle`,[[`circle`,{cx:`12`,cy:`12`,r:`10`,key:`1mglay`}]]);export{t};

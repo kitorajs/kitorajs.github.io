@@ -1,0 +1,1 @@
+import{Gc as e,Qc as t,Vc as n,r}from"./index-YT43GRdg.js";import{i,r as a,t as o}from"./docs-B9wU42Rw.js";var s=t();function c(){let{section:t}=r.useParams(),c=a(`/docs/${t}`);if(c)return(0,s.jsx)(e,{to:c,replace:!0});let l=o.find(e=>e.section===t);return l?(0,s.jsx)(e,{to:i(l),replace:!0}):(0,s.jsx)(n,{})}export{c as component};

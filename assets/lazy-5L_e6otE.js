@@ -1,0 +1,3 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/editor-DJzDvBw_.js"])))=>i.map(i=>d[i]);
+import{r as e}from"./rolldown-runtime-S-ySWqyJ.js";import{Qc as t,nl as n,zc as r}from"./index-YT43GRdg.js";import{a as i}from"./shell-DUJjI6Rg.js";var a=e(n(),1),o=t(),s=20,c=16,l=(0,a.lazy)(()=>r(()=>import(`./editor-DJzDvBw_.js`).then(e=>e.f).then(e=>({default:e.CodeEditorPreset})),__vite__mapDeps([0])));function u(e){let t=(e.value??e.defaultValue??``).split(`
+`).length;return(0,o.jsx)(a.Suspense,{fallback:(0,o.jsx)(i,{kind:`code`,header:e.header??e.filename!==void 0?`code`:!1,statusBar:e.statusBar!==!1,bodyStyle:{height:e.height??t*s+c,minHeight:e.minHeight,maxHeight:e.maxHeight},className:e.className}),children:(0,o.jsx)(l,{...e})})}export{u as t};

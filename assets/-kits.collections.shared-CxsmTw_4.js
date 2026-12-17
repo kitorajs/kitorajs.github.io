@@ -1,1 +1,0 @@
-import{Ai as e,Qc as t}from"./index-5_MGVkUx.js";var n=t();function r({children:t,testId:r,className:i,minHeight:a}){return(0,n.jsx)(`div`,{"data-testid":r,className:e(`rounded-xl border bg-background p-4 shadow-sm`,i),style:a===void 0?void 0:{minHeight:a},children:t})}export{r as t};

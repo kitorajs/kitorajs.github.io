@@ -1,1 +1,0 @@
-import{r as e}from"./rolldown-runtime-S-ySWqyJ.js";import{Yr as t,nl as n}from"./index-5_MGVkUx.js";function r(e){return{activeLayerId(){let t=e.top();return t?t.name??t.id:null},subscribe:t=>e.subscribe(t)}}var i=e(n(),1);function a(){let e=t()?.stack??null;return(0,i.useMemo)(()=>e?r(e):null,[e])}export{a as t};

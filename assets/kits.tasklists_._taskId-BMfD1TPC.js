@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/kits.tasklists_._taskId-DV1kfZzb.js"])))=>i.map(i=>d[i]);
-import{Hc as e,Uc as t,zc as n}from"./index-5_MGVkUx.js";var r=t(`/kits/tasklists_/$taskId`)({component:e(()=>n(()=>import(`./kits.tasklists_._taskId-DV1kfZzb.js`),__vite__mapDeps([0])),`component`)});export{r as t};

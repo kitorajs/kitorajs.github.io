@@ -1,1 +1,0 @@
-import{Ai as e,Qc as t}from"./index-5_MGVkUx.js";var n=t();function r({className:t,...r}){return(0,n.jsx)(`div`,{"data-slot":`skeleton`,className:e(`animate-pulse motion-reduce:animate-none rounded-[var(--dk-skeleton-radius,calc(var(--radius)*1))] bg-[color:var(--dk-skeleton-bg,var(--muted))]`,t),...r})}export{r as t};
