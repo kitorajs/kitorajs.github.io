@@ -1,0 +1,1 @@
+import{In as e,Ir as t}from"./index-Dg2kbrwn.js";function n(){return e()}function r(e,n){return t(e,n)}export{n,r as t};

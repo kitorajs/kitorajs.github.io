@@ -1,1 +1,0 @@
-import{ls as e}from"./index-YT43GRdg.js";function t(t){return e(t)}export{t};
