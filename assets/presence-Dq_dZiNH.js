@@ -1,0 +1,1 @@
+import{ls as e}from"./index-CCQMk9ai.js";function t(t){return e(t)}export{t};

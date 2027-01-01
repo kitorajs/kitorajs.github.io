@@ -1,1 +1,0 @@
-import{ls as e}from"./index-Dg2kbrwn.js";function t(t){return e(t)}export{t};
