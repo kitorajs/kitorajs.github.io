@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/kits.tabster.docs._topic-Lv3D14Zq.js"])))=>i.map(i=>d[i]);
-import{Hc as e,Uc as t,zc as n}from"./index-CCQMk9ai.js";var r=t(`/kits/tabster/docs/$topic`)({component:e(()=>n(()=>import(`./kits.tabster.docs._topic-Lv3D14Zq.js`),__vite__mapDeps([0])),`component`)});export{r as t};

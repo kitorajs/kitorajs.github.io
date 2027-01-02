@@ -1,1 +1,0 @@
-import{n as e}from"./truncate-BdKZ8IaB.js";export{e as default};

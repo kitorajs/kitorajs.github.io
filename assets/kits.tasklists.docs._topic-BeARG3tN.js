@@ -1,0 +1,1 @@
+import{t as e}from"./kit-docs-BnNACtUg.js";import{Qc as t}from"./index-CENBFJqr.js";import{t as n}from"./kits.tasklists.docs._topic-DCmyB2OK.js";import"./kit-gallery-CPXgsbIb.js";var r=t();function i(){let{topic:t}=n.useParams();return(0,r.jsx)(e,{gallery:`/kits/tasklists`,topic:t})}export{i as component};
